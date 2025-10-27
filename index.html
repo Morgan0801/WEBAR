@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebAR - Switch Plats</title>
+</head>
+<body>
+    <div id="app">
+        <canvas id="ar-canvas"></canvas>
+        
+        <div class="loader" id="loader">
+            🔄 Chargement de l'expérience AR...
+        </div>
+
+        <div class="controls">
+            <button class="dish-btn active" data-dish="plat_1">🍰 Macarons</button>
+            <button class="dish-btn" data-dish="plat_2">🍗 Poulet-Pâtes</button>
+            <button class="dish-btn" data-dish="plat_3">👟 Chaussure</button>
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
